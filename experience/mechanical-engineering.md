@@ -1,5 +1,5 @@
-## Mechanical Engineering
-# Education
+# Mechanical Engineering
+## Education
 Master of Science in Mechanical Engineering
 Union College
 Graduated: 2012
@@ -8,8 +8,8 @@ Bachelor of Mechanical Engineering
 University of Minnesota, Minneapolis
 Graduated: 2009
 
-# Professional Experience
-# Naval Nuclear Laboratory | https://navalnuclearlab.energy.gov/
+## Professional Experience
+### Naval Nuclear Laboratory | https://navalnuclearlab.energy.gov/
 February 2010 – August 2017
 Associate Engineer > Mid-Level Engineer > Advanced Engineer
 
@@ -145,7 +145,7 @@ Restored the operational capability of an experimental measurement system that h
 
 The complete experimental capability combined specimen-handling equipment, reliable measurement acquisition, and quantified measurement uncertainty. This enabled experimental results to be used to evaluate theoretical calculations originating in the 1950s.
 
-# General Atomics – Electromagnetic Systems (EMS) | https://www.ga.com/about/ems
+### General Atomics – Electromagnetic Systems (EMS) | https://www.ga.com/about/ems
 November 2018 – December 2019
 Mechanical Engineer 3
 
