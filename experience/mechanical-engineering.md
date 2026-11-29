@@ -1,10 +1,10 @@
 # Mechanical Engineering
 ## Education
-Master of Science in Mechanical Engineering
+### Master of Science in Mechanical Engineering
 Union College
 Graduated: 2012
 
-Bachelor of Mechanical Engineering
+### Bachelor of Mechanical Engineering
 University of Minnesota, Minneapolis
 Graduated: 2009
 
@@ -184,7 +184,7 @@ Modified the motor mounting configuration and rearranged associated components t
 
 The redesign addressed the risk of catastrophic enclosure failure during live experimental operation.
 
-# Overall Engineering Profile
+## Overall Engineering Profile
 Mechanical engineering experience spanning the complete lifecycle of equipment design, experimental systems, and measurement technologies in highly regulated and technically demanding engineering environments.
 
 Combines traditional mechanical engineering fundamentals with end-to-end engineering project ownership, stakeholder-driven design, systems engineering, structural and thermal analysis, geometric tolerancing, quality assurance, metrology, controls, instrumentation, and experimental validation.
