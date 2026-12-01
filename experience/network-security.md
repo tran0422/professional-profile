@@ -10,6 +10,10 @@ Specializes in Palo Alto Networks technologies, with additional hands-on impleme
 
 A significant part of this work involves inheriting existing network environments, identifying architectural deficiencies, challenging incorrect assumptions, and developing solutions that account for the interactions between routing, security enforcement, identity, and application requirements.
 
+## Education
+Master of Science in Cybersecurity Engineering
+University of San Diego: 2021
+
 ## Professional Experience
 ### CDW | cdw.com
 Senior Network Security Engineer
