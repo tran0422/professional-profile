@@ -96,13 +96,6 @@ If the technology does not address a meaningful organizational need, I see no re
 
 This reflects my broader approach to technology adoption: evaluate the problem first, determine whether a tool provides practical value, and avoid introducing unnecessary complexity.
 
-## Startup and Product Thinking
-I have a particular interest in the startup ecosystem and enjoy helping founders and startup teams think through product ideas, technical decisions, and business considerations.
-
-My approach is generally that of a technically informed generalist rather than an industry-specific business consultant.
-
-My startup-related discussions have primarily occurred through participation in Startup Weekend and interactions with founders and other participants in the startup community. I have not established a formal consulting or startup advisory practice.
-
 ## Personal AI Infrastructure and Automation
 I independently designed and deployed a personal AI infrastructure environment on an Ubuntu virtual private server hosted in Oracle Cloud Infrastructure (OCI).
 
@@ -130,6 +123,13 @@ LLM provider integration and configuration
 I document individual deployment experiences, configuration decisions, and technical lessons learned through my Substack publications.
 
 This initiative reflects my interest in independently exploring emerging technologies, understanding their underlying infrastructure, and integrating them into practical personal workflows.
+
+## Startup and Product Thinking
+I have a particular interest in the startup ecosystem and enjoy helping founders and startup teams think through product ideas, technical decisions, and business considerations.
+
+My approach is generally that of a technically informed generalist rather than an industry-specific business consultant.
+
+My startup-related discussions have primarily occurred through participation in Startup Weekend and interactions with founders and other participants in the startup community. I have not established a formal consulting or startup advisory practice.
 
 ### Problem and Customer Validation
 When evaluating a startup idea, my first question is: What pain is the startup solving?
