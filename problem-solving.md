@@ -103,6 +103,34 @@ My approach is generally that of a technically informed generalist rather than a
 
 My startup-related discussions have primarily occurred through participation in Startup Weekend and interactions with founders and other participants in the startup community. I have not established a formal consulting or startup advisory practice.
 
+## Personal AI Infrastructure and Automation
+I independently designed and deployed a personal AI infrastructure environment on an Ubuntu virtual private server hosted in Oracle Cloud Infrastructure (OCI).
+
+The environment runs OpenClaw and OpenCode in separate Docker containers, with outbound-only internet connectivity through an OCI NAT Gateway. I use Tailscale to establish secure remote access from my personal computer to the Ubuntu server.
+
+OpenClaw integration:
+Integrated OpenClaw with my personal Google Workspace account, enabling it to create Google Docs and access designated Google Drive folders.
+Integrated OpenClaw with Discord as a bot interface for conversational interaction and task execution without needing to access the Ubuntu server directly.
+Configured OpenRouter to provide access to multiple large language models (LLMs).
+
+OpenCode integration:
+Deployed OpenCode in a separate Docker container.
+Integrated OpenCode with OpenAI's API through the OpenAI developer platform (OpenAI Console).
+
+Infrastructure and deployment:
+Oracle Cloud Infrastructure (OCI)
+Ubuntu Linux
+Docker containerization
+NAT Gateway and outbound-only network connectivity
+Tailscale for remote access
+Google Workspace API integration
+Discord bot integration
+LLM provider integration and configuration
+
+I document individual deployment experiences, configuration decisions, and technical lessons learned through my Substack publications.
+
+This initiative reflects my interest in independently exploring emerging technologies, understanding their underlying infrastructure, and integrating them into practical personal workflows.
+
 ### Problem and Customer Validation
 When evaluating a startup idea, my first question is: What pain is the startup solving?
 
