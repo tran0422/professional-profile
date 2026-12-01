@@ -121,6 +121,8 @@ Discord bot integration
 LLM provider integration and configuration
 
 I document individual deployment experiences, configuration decisions, and technical lessons learned through my Substack publications.
+OpenClaw: https://tran0422.substack.com/p/ai-stack-deploy-openclaw
+OpenCode: https://tran0422.substack.com/p/deploying-opencode-on-ubuntu-vps
 
 This initiative reflects my interest in independently exploring emerging technologies, understanding their underlying infrastructure, and integrating them into practical personal workflows.
 
